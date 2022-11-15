@@ -6,6 +6,6 @@
 # Solution
 ![security](https://user-images.githubusercontent.com/16074833/201939831-26f33de1-e41e-4769-9bb7-73e4156c7717.png)
 
-1. **Queueing** by using S3 and AWS Batch we can effectively create a queue of jobs that the API can read from. 
+1. **Queueing** by using S3 and AWS Batch we can effectively create a queue of jobs that the API can read from. Data can asynchronously get added to the S3 Bucket and then AWS Batch can have a queue of jobs that link back to the S3 bucket through user emails.
 2. **Access Controls and Encryption** by using S3 Encryption and only allowing the batch jobs and API to read from the bucket we can ensure no malicious hands get on user data. In order to allow cleanup by admins we _can_ allow for delete access to human users.
 
