@@ -4,3 +4,4 @@
 3. iNaturalist only allows for ~1 request to their API per second per oauth token. This means that we need to be able to queue up jobs for submissions which in turn means that we need to be able to hold onto credentials for at least the amount of time between submission of consent to upload and the upload itself. Furthermore during that time we need a way to let the user know that submissions are in progress so that they don't end up creating duplications of work. 
 
 # Solution
+!(Security Diagram)[diagrams/security.png]
